@@ -1,0 +1,9 @@
+bcrypt
+fastapi~=0.108.0
+httpx
+jinja2
+passlib
+PyJWT
+python-multipart
+uvicorn
+validate_email_address

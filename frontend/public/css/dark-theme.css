@@ -1,0 +1,855 @@
+/* ============================================================
+   RECAPPIE — DARK THEME OVERRIDE
+   Loaded after tooplate-style.css on every page.
+   All colour tokens are defined here for easy adjustment.
+   ============================================================ */
+
+:root {
+  --bg-base:        #0f0f0f;
+  --bg-surface:     #1a1a1a;
+  --bg-elevated:    #242424;
+  --text-primary:   #e8e8e8;
+  --text-secondary: #a0a0a0;
+  --text-muted:     #606060;
+  --accent:         #29ca8e;
+  --accent-dim:     #1fa870;
+  --border:         #2c2c2c;
+  --border-input:   #3a3a3a;
+}
+
+/* ── Global ─────────────────────────────────────────────── */
+
+body {
+  background-color: var(--bg-base) !important;
+  color: var(--text-secondary);
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary) !important;
+}
+
+p {
+  color: var(--text-secondary);
+}
+
+a {
+  color: var(--text-secondary);
+}
+
+a:hover, a:focus {
+  color: var(--accent) !important;
+  text-decoration: none;
+}
+
+hr {
+  border-color: var(--border);
+}
+
+small, .small {
+  color: var(--text-muted);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--bg-base); }
+::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--accent-dim); }
+
+/* ── Defeat inline style="" backgrounds ─────────────────── */
+
+/* Handles style="background: #f7f6ef" / "#faf5df" on section wrappers */
+#feature[style],
+#Details[style],
+#home[style],
+section[style],
+.tm-section[style] {
+  background: var(--bg-base) !important;
+}
+
+/* ── Navbar ─────────────────────────────────────────────── */
+
+.custom-navbar,
+.navbar-default {
+  background-color: rgba(15, 15, 15, 0.97) !important;
+  border-bottom: 1px solid var(--border) !important;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+}
+
+.top-nav-collapse {
+  background-color: var(--bg-surface) !important;
+}
+
+.navbar-default .navbar-brand,
+.custom-navbar .navbar-brand {
+  color: var(--text-primary) !important;
+}
+
+.navbar-default .navbar-nav > li > a,
+.custom-navbar .navbar-nav > li > a {
+  color: var(--text-secondary) !important;
+}
+
+.navbar-default .navbar-nav > li > a:hover,
+.navbar-default .navbar-nav > li > a:focus,
+.custom-navbar .navbar-nav > li > a:hover,
+.custom-navbar .navbar-nav > li > a:focus {
+  color: var(--accent) !important;
+}
+
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .active > a:hover,
+.navbar-default .navbar-nav > .active > a:focus {
+  background-color: transparent !important;
+  color: var(--accent) !important;
+}
+
+/* Mobile collapse */
+.navbar-default .navbar-collapse,
+.navbar-default .navbar-form {
+  background-color: var(--bg-surface) !important;
+  border-color: var(--border) !important;
+}
+
+.navbar-default .navbar-toggle {
+  border-color: var(--border);
+}
+
+.navbar-default .navbar-toggle .icon-bar {
+  background-color: var(--text-secondary);
+}
+
+.navbar-default .navbar-toggle:hover,
+.navbar-default .navbar-toggle:focus {
+  background-color: var(--bg-elevated);
+}
+
+/* ── Hero / Overlay ──────────────────────────────────────── */
+
+.overlay {
+  background: rgba(10, 10, 10, 0.88) !important;
+}
+
+#home {
+  background-color: var(--bg-base) !important;
+}
+
+/* ── Recipe Cards ────────────────────────────────────────── */
+
+.pricing-thumb,
+.pricing-thumb-2 {
+  background-color: var(--bg-surface) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex !important;
+  flex-direction: column !important;
+  padding: 0 !important;
+  min-height: unset !important;
+  max-height: unset !important;
+  overflow: hidden !important;
+}
+
+.pricing-thumb:hover,
+.pricing-thumb-2:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.7) !important;
+}
+
+/* ── Login Panel ─────────────────────────────────────── */
+
+.pricing-thumb-login {
+  background-color: var(--bg-surface) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.5) !important;
+}
+
+.pricing-thumb-login .form-control {
+  background-color: var(--bg-elevated) !important;
+  border: 1px solid var(--border-input) !important;
+  border-radius: 8px !important;
+  padding: 0.5rem 0.75rem !important;
+  color: var(--text-primary) !important;
+}
+
+.pricing-thumb-login .form-control:focus {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 2px rgba(41, 202, 142, 0.15) !important;
+}
+
+.pricing-thumb h4,
+.pricing-thumb-2 h4,
+.pricing-thumb h3,
+.pricing-thumb-2 h3 {
+  color: var(--text-primary) !important;
+}
+
+.pricing-thumb .pricing-thumb-image,
+.pricing-thumb-2 .pricing-thumb-image {
+  order: -1;
+  padding: 0 !important;
+  margin: 0 !important;
+  width: 100% !important;
+  height: 220px !important;
+  min-height: 220px !important;
+  background: #0f0f0f !important;
+}
+
+.pricing-thumb .pricing-thumb-image a,
+.pricing-thumb-2 .pricing-thumb-image a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.pricing-thumb .pricing-thumb-image img,
+.pricing-thumb-2 .pricing-thumb-image img,
+.pricing-thumb .pricing-thumb-image a img,
+.pricing-thumb-2 .pricing-thumb-image a img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  border-radius: 0 !important;
+  display: block !important;
+  max-height: unset !important;
+}
+
+.pricing-thumb .pricing-title,
+.pricing-thumb-2 .pricing-title {
+  padding: 14px 16px 6px !important;
+}
+
+.pricing-thumb .pricing-bottom-left,
+.pricing-thumb-2 .pricing-bottom-left {
+  padding: 6px 16px 14px !important;
+}
+
+/* ── Detail Boxes ────────────────────────────────────────── */
+
+.detail-box,
+.detail-box-2 {
+  background-color: var(--bg-surface) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 12px;
+  color: var(--text-secondary);
+}
+
+.detail-box h1,
+.detail-box h2,
+.detail-box h3,
+.detail-box h4,
+.detail-box-2 h1,
+.detail-box-2 h2,
+.detail-box-2 h3,
+.detail-box-2 h4 {
+  color: var(--text-primary) !important;
+}
+
+/* ── Form Controls ───────────────────────────────────────── */
+
+.form-control {
+  background-color: transparent !important;
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 1px solid var(--border-input) !important;
+  border-radius: 0 !important;
+  color: var(--text-primary) !important;
+  box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+}
+
+.form-control:focus {
+  border-bottom-color: var(--accent) !important;
+  box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+  background-color: transparent !important;
+}
+
+.form-control::placeholder,
+.form-control::-webkit-input-placeholder,
+.form-control:-ms-input-placeholder {
+  color: var(--text-muted) !important;
+}
+
+/* Bootstrap 3 sets white bg on inputs — override */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="search"],
+input[type="tel"],
+input[type="url"],
+textarea {
+  background-color: transparent !important;
+  background: transparent !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-input) !important;
+}
+
+select,
+select.form-control {
+  background-color: var(--bg-elevated) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-input) !important;
+  border-radius: 6px !important;
+}
+
+select option {
+  background-color: var(--bg-elevated);
+  color: var(--text-primary);
+}
+
+label {
+  color: var(--text-secondary);
+}
+
+.form-group label {
+  color: var(--text-secondary);
+}
+
+/* Input groups */
+.input-group-addon {
+  background-color: var(--bg-elevated) !important;
+  border-color: var(--border-input) !important;
+  color: var(--text-secondary) !important;
+}
+
+/* ── Buttons ─────────────────────────────────────────────── */
+
+/* Primary action / delete */
+.section-btn,
+.delete-btn {
+  background-color: #c0392b !important;
+  border-color: #c0392b !important;
+  color: #fff !important;
+  border-radius: 8px;
+}
+
+.section-btn:hover,
+.delete-btn:hover {
+  background-color: transparent !important;
+  border-color: var(--accent) !important;
+  color: var(--accent) !important;
+}
+
+/* Cuisine type */
+.cuisine-btn {
+  background-color: #d35400 !important;
+  border-color: #d35400 !important;
+  color: #fff !important;
+  border-radius: 8px;
+}
+
+.cuisine-btn:hover {
+  background-color: var(--accent) !important;
+  border-color: var(--accent) !important;
+  color: #fff !important;
+}
+
+/* Meal type / link style */
+.meal-btn,
+.link-btn {
+  background-color: #2471a3 !important;
+  border-color: #2471a3 !important;
+  color: #fff !important;
+  border-radius: 8px;
+}
+
+.meal-btn:hover,
+.link-btn:hover {
+  background-color: var(--accent) !important;
+  border-color: var(--accent) !important;
+  color: #fff !important;
+}
+
+/* Generic Bootstrap btn-default */
+.btn-default {
+  background-color: var(--bg-elevated) !important;
+  border-color: var(--border) !important;
+  color: var(--text-primary) !important;
+}
+
+.btn-default:hover,
+.btn-default:focus {
+  background-color: var(--bg-surface) !important;
+  border-color: var(--accent) !important;
+  color: var(--accent) !important;
+}
+
+/* btn-success → accent green */
+.btn-success {
+  background-color: var(--accent) !important;
+  border-color: var(--accent-dim) !important;
+  color: #0f0f0f !important;
+}
+
+.btn-success:hover,
+.btn-success:focus {
+  background-color: var(--accent-dim) !important;
+  border-color: var(--accent-dim) !important;
+  color: #0f0f0f !important;
+}
+
+/* btn-primary */
+.btn-primary {
+  background-color: #2471a3 !important;
+  border-color: #2471a3 !important;
+  color: #fff !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--accent) !important;
+  border-color: var(--accent) !important;
+  color: #fff !important;
+}
+
+/* btn-danger */
+.btn-danger {
+  background-color: #c0392b !important;
+  border-color: #c0392b !important;
+  color: #fff !important;
+}
+
+/* ── Tabs ────────────────────────────────────────────────── */
+
+#feature .nav-tabs,
+.nav-tabs {
+  border-bottom: 1px solid var(--border) !important;
+  background: transparent !important;
+}
+
+#feature .nav-tabs > li > a,
+.nav-tabs > li > a {
+  background-color: transparent !important;
+  border: none !important;
+  color: var(--text-muted) !important;
+  border-radius: 0 !important;
+}
+
+#feature .nav-tabs > li > a:hover,
+.nav-tabs > li > a:hover {
+  color: var(--text-primary) !important;
+  border-bottom: 2px solid var(--text-secondary) !important;
+  background: transparent !important;
+}
+
+#feature .nav-tabs > li.active > a,
+#feature .nav-tabs > li.active > a:hover,
+#feature .nav-tabs > li.active > a:focus,
+.nav-tabs > li.active > a,
+.nav-tabs > li.active > a:hover,
+.nav-tabs > li.active > a:focus {
+  background-color: transparent !important;
+  border: none !important;
+  border-bottom: 2px solid var(--accent) !important;
+  color: var(--accent) !important;
+}
+
+.tab-content {
+  background-color: transparent !important;
+  border: none !important;
+}
+
+/* ── Panels / Wells / Alerts ─────────────────────────────── */
+
+.panel,
+.panel-default {
+  background-color: var(--bg-surface) !important;
+  border-color: var(--border) !important;
+}
+
+.panel-default > .panel-heading {
+  background-color: var(--bg-elevated) !important;
+  border-color: var(--border) !important;
+  color: var(--text-primary) !important;
+}
+
+.panel-body {
+  color: var(--text-secondary);
+}
+
+.well {
+  background-color: var(--bg-elevated) !important;
+  border-color: var(--border) !important;
+  color: var(--text-secondary);
+}
+
+/* ── Tables ──────────────────────────────────────────────── */
+
+table,
+.table {
+  color: var(--text-secondary) !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+  background-color: var(--bg-elevated) !important;
+}
+
+.table > thead > tr > th,
+.table > tbody > tr > td {
+  border-color: var(--border) !important;
+}
+
+/* ── Footer / Contact ────────────────────────────────────── */
+
+footer,
+#contact,
+.footer,
+.tm-footer {
+  background-color: var(--bg-surface) !important;
+  border-top: 1px solid var(--border) !important;
+  color: var(--text-muted);
+}
+
+footer h1, footer h2, footer h3, footer h4,
+#contact h1, #contact h2, #contact h3, #contact h4 {
+  color: var(--text-secondary) !important;
+}
+
+footer p, footer small,
+#contact p, #contact small {
+  color: var(--text-muted) !important;
+}
+
+footer a, #contact a {
+  color: var(--text-muted) !important;
+}
+
+footer a:hover, #contact a:hover {
+  color: var(--accent) !important;
+}
+
+/* ── Misc Components ─────────────────────────────────────── */
+
+.team-thumb {
+  background-color: var(--bg-surface) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 12px;
+}
+
+/* Toggle / checkbox slider */
+input[type="checkbox"]:checked + .slider,
+input[type="checkbox"]:checked + label {
+  background-color: var(--accent) !important;
+}
+
+.slider {
+  background-color: var(--border-input);
+}
+
+/* .text-success → brand green */
+.text-success {
+  color: var(--accent) !important;
+}
+
+.text-muted {
+  color: var(--text-muted) !important;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  background-color: var(--bg-elevated) !important;
+  border-radius: 8px;
+}
+
+.breadcrumb > li,
+.breadcrumb > li + li::before {
+  color: var(--text-muted) !important;
+}
+
+.breadcrumb > .active {
+  color: var(--text-secondary) !important;
+}
+
+/* Pagination */
+.pagination > li > a,
+.pagination > li > span {
+  background-color: var(--bg-surface) !important;
+  border-color: var(--border) !important;
+  color: var(--text-secondary) !important;
+}
+
+.pagination > li > a:hover {
+  background-color: var(--bg-elevated) !important;
+  color: var(--accent) !important;
+}
+
+.pagination > .active > a,
+.pagination > .active > span {
+  background-color: var(--accent) !important;
+  border-color: var(--accent) !important;
+  color: #0f0f0f !important;
+}
+
+/* Dropdown menus */
+.dropdown-menu {
+  background-color: var(--bg-surface) !important;
+  border: 1px solid var(--border) !important;
+}
+
+.dropdown-menu > li > a {
+  color: var(--text-secondary) !important;
+}
+
+.dropdown-menu > li > a:hover,
+.dropdown-menu > li > a:focus {
+  background-color: var(--bg-elevated) !important;
+  color: var(--accent) !important;
+}
+
+/* Modal */
+.modal-content {
+  background-color: var(--bg-surface) !important;
+  border: 1px solid var(--border) !important;
+  color: var(--text-secondary);
+}
+
+.modal-header {
+  border-bottom-color: var(--border) !important;
+}
+
+.modal-footer {
+  border-top-color: var(--border) !important;
+}
+
+.modal-title {
+  color: var(--text-primary) !important;
+}
+
+/* List group */
+.list-group-item {
+  background-color: var(--bg-surface) !important;
+  border-color: var(--border) !important;
+  color: var(--text-secondary) !important;
+}
+
+.list-group-item:hover {
+  background-color: var(--bg-elevated) !important;
+}
+
+/* Badges */
+.badge {
+  background-color: var(--accent) !important;
+  color: #0f0f0f !important;
+}
+
+/* Jumbotron */
+.jumbotron {
+  background-color: var(--bg-surface) !important;
+  color: var(--text-secondary);
+}
+
+/* ── Media Carousel (recappies.html) ────────────────────── */
+
+.media-carousel-widget {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #0f0f0f;
+  max-width: 560px;
+  margin: 1.5rem auto 0;
+}
+
+.mc-track {
+  display: flex;
+  transition: transform 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.mc-slide {
+  min-width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mc-slide img,
+.mc-slide video {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  display: block !important;
+  border-radius: 0 !important;
+  max-width: unset !important;
+  max-height: unset !important;
+}
+
+.mc-prev,
+.mc-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.45);
+  border: none;
+  color: #fff;
+  font-size: 2rem;
+  line-height: 1;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+  z-index: 2;
+  padding: 0;
+}
+.mc-prev { left: 10px; }
+.mc-next { right: 10px; }
+.mc-prev:hover,
+.mc-next:hover { background: rgba(0, 0, 0, 0.75); }
+
+.mc-dots {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 6px;
+  z-index: 2;
+}
+
+.mc-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+.mc-dot.active {
+  background: #fff;
+  transform: scale(1.25);
+}
+
+/* ── Instruction Cards + Carousel ───────────────────────── */
+
+.ic-toggle-btn {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  border-radius: 8px;
+  padding: 6px 16px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+.ic-toggle-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.ic-card {
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.ic-card img,
+.ic-card video {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 280px;
+  object-fit: contain;
+  border-radius: 8px;
+  margin-top: 0.75rem;
+}
+
+.ic-step-label {
+  display: inline-block;
+  background: var(--accent);
+  color: #0f0f0f;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: 20px;
+  padding: 2px 12px;
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.04em;
+}
+
+/* Instruction Carousel */
+.ic-carousel-widget {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.ic-track {
+  display: flex;
+  transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.ic-slide {
+  min-width: 100%;
+  box-sizing: border-box;
+}
+
+.ic-slide-inner {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 0 2px;
+  color: var(--text-secondary);
+}
+
+.ic-slide-inner img,
+.ic-slide-inner video {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 280px;
+  object-fit: contain;
+  border-radius: 8px;
+  margin-top: 0.75rem;
+}
+
+.ic-prev,
+.ic-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  border: none;
+  color: #fff;
+  font-size: 2rem;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  padding: 0;
+  transition: background 0.2s;
+}
+.ic-prev { left: 8px; }
+.ic-next { right: 8px; }
+.ic-prev:hover,
+.ic-next:hover { background: rgba(0, 0, 0, 0.8); }
+
+.ic-dots {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 0 4px;
+}
+
+.ic-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--border);
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+.ic-dot.active {
+  background: var(--accent);
+  transform: scale(1.25);
+}

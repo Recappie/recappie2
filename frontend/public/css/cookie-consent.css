@@ -1,0 +1,35 @@
+/* public/styles/cookie-consent.css */
+
+#cookie-consent-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #f1f1f1;
+  padding: 10px;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#cookie-consent-banner p {
+  margin: 0;
+}
+
+#accept-cookies {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+#accept-cookies:hover {
+  background-color: #45a049;
+}
+
+.hidden {
+  display: none;
+}

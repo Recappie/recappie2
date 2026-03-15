@@ -1,0 +1,74 @@
+Using SQLite for PoC
+
+-----------
+recappies
+-----------
+ID - INTEGER
+Chef - INTEGER
+Title - TEXT
+Ingredients - BLOB
+Instructions - TEXT -> to be deprecated
+Cuisine - INT
+Meal - INT
+Time - INT
+Difficulty - INT
+Media - TEXT -> links to a single image for the meal
+
+Ingredients is a BLOB containing a python dictionary:
+{<INGREDIENT ID>: <AMOUNT>}
+
+-----------
+recappie_instructions_X
+-----------
+ID = INTEGER
+Step = TEXT
+Media = TEXT -> links to an image (or in future video) uploaded
+
+-----------
+ingredients
+-----------
+ID - INTEGER
+Name - TEXT
+Icon - BLOB
+
+
+-----------
+chefs
+-----------
+ID - INTEGER
+Name - TEXT
+Username - TEXT
+Icon - TEXT
+Credentials - TEXT
+Description - TEXT
+Validates - INTEGER
+
+-----------
+collection
+-----------
+ID - INTEGER
+Name - TEXT
+Icon - BLOB
+Owner - INTEGER
+recappies - BLOB
+Public - INTEGER (Sqlite boolean 0 is private, 1 is public)
+
+The recappies BLOB is a python list of integers which are the recappies to include in the collection
+
+-----------
+Cuisine
+-----------
+ID - INTEGER
+Name - TEXT
+
+-----------
+Meal
+-----------
+ID - INTEGER
+Name - TEXT
+
+-----------
+DIFFICULTY
+-----------
+ID = INTEGER
+Name - TEXT

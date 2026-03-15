@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+	 <title>Recappie</title>
+     <meta charset="UTF-8">
+     <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+     <meta name="description" content="">
+     <meta name="keywords" content="">
+     <meta name="team" content="">
+     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+     <meta id="ogtitle" property="og:title" content="Recappie">
+     <meta id="ogdescription" property="og:description" content="">
+     <meta id="ogimage" property="og:image" content="/images/recappie_icons/default.png">
+     <meta id="ogurl" property="og:url" content="/index">
+
+     <link rel="stylesheet" href="css/bootstrap.min.css">
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+     <link rel="stylesheet" href="css/owl.carousel.css">
+     <link rel="stylesheet" href="css/owl.carousel-2.css">
+     <link rel="stylesheet" href="css/owl.carousel-3.css">
+     <link rel="stylesheet" href="css/owl.theme.default.min.css">
+     <link rel="stylesheet" href="css/font-awesome.min.css">
+     <link rel="stylesheet" href="css/cookie-consent.css">
+
+
+     <!-- MAIN CSS -->
+     <link rel="stylesheet" href="css/tooplate-style.css">
+     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+
+
+</head>
+<body>
+
+
+     <!-- MENU -->
+     <section class="navbar custom-navbar navbar-fixed-top" role="navigation">
+          <div class="container">
+
+               <div class="navbar-header">
+                    <button class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                         <span class="icon icon-bar"></span>
+                         <span class="icon icon-bar"></span>
+                         <span class="icon icon-bar"></span>
+                    </button>
+
+                    <!-- lOGO TEXT HERE -->
+                    <a href="/cookbook" class="navbar-brand"><img src="images/icon.png" width="50" height="50"/>Recappie
+                    </a>
+               </div>
+
+               <!-- MENU LINKS -->
+               <div class="collapse navbar-collapse">
+                    <ul class="nav navbar-nav">
+                         <li><a href="#Overview" class="smoothScroll">Recappie Info</a></li>
+                         <li><a href="#LetsCook" class="smoothScroll">Let's Cook!</a></li>
+                         <li><a href="#Influence" class="smoothScroll">Meal Influence</a></li>
+                         <li><a href="#Rating" class="smoothScroll">Rate Recappie</a></li>
+                         <li><a href="#Chef" class="smoothScroll">Meet the Chef</a></li>
+                    </ul>
+               </div>
+
+          </div>
+     </section>
+
+
+     <!-- FEATURE -->
+     <section id="home" data-stellar-background-ratio="0.5">
+          <div class="overlay"></div>
+          <div class="container">
+               <div class="row">
+                    <div class="col-md-offset-3 col-md-6 col-sm-6">
+                         <button class="delete-btn pricing-btn" onclick="window.open('https://recappie.atlassian.net/servicedesk/customer/portal/1');">Beta Testing in progress - click here to leave feedback</button>
+                         <div id = "recappie_title" class="home-info"></div>
+                         <button class="link-btn pricing-btn"
+                                 onclick="document.getElementById('Overview').scrollIntoView();">Recappie Info
+                         </button>
+                         <button
+                            class="link-btn pricing-btn"
+                                 onclick="document.getElementById('ingredients_view').scrollIntoView();">Ingredients
+                         </button>
+                         <button
+                            class="link-btn pricing-btn"
+                                 onclick="document.getElementById('LetsCook').scrollIntoView();">Let's
+                              Cook</button>
+
+                         <div id="owl-media-carousel" class="owl-carousel-2 owl-theme-2">
+                         </div>
+                    </div>
+
+               </div>
+          </div>
+     </section>
+
+
+     <section id="Overview" data-stellar-background-ratio="0.5">
+          <div class="pricing-thumb-login">
+          <div class="container">
+
+                    <div class="col-md-12 col-sm-12">
+                         <div class="row">
+                              <div id="recappie_description" class="pricing-dollar h3"></div>
+
+                         </div>
+                         <hr/>
+                         <div class="row">
+                              <span class="pricing-dollar"><h4 id="recappie_serves"></h4></span>
+                              <span class="pricing-dollar"><h4 id="recappie_difficulty"></h4></span>
+                         </div><hr/>
+                         <div class="row">
+                              <span class="pricing-dollar"><h4 id="recappie_preptime"></h4></span><br>
+                              <span class="pricing-dollar"><h4 id="recappie_time"></h4></span><br>
+                              <span class="pricing-dollar"><h4 id="recappie_total_time"></h4></span>
+                         </div>
+                         <hr/>
+                         <div class="row">
+                              <span class="pricing-dollar"><button type="submit"
+                                                                         class="cuisine-btn pricing-btn" id="recappie_cuisine"></button></button></span>
+                              <span class="pricing-dollar" id="recappie_meals"></span>
+                         </div>
+                         <div class="row">
+                              <span class="pricing-dollar"><h2>
+                                        <a href="javascript:void(0)" onclick="shareGeneric()"
+                                          ><img src="/images/recappie_icons/share.png" height="30" width="30"/></a>
+                                        <a href="https://www.pinterest.com/pin/create/button/"
+                                             data-pin-do="buttonBookmark"
+                                           data-pin-custom="true"><i class="fa fa-pinterest" aria-hidden="true"></i></a>
+                                   <!--
+                                           data
+                                             -pin-round
+                                             ="true"
+                                             data-pin-tall="true">-->
+                                        <a href="javascript:void(0)"
+                                                                    onclick="shareOnWhatsApp()" class="fa fa-whatsapp"
+                                          attr="whatsapp icon"></a>
+                                        <a href="javascript:void(0)" onclick="shareOnTwitter()"
+                                          class="fa fa-twitter" attr="twitter icon"></a>
+                                        <a id="favourite" href="javascript:void(0)" onclick="addFavourite()"
+                                           class="fa fa-star-o"></a></h2>
+                              </span>
+                         </div>
+                         <div class="row">
+                              <input id="date" type="datetime-local" ></input>
+                         </div>
+                         <div class="row">
+                              <h2><button><i class="fa fa-calendar"
+                                         onclick="const calendarContainer = document.getElementById('date');createAppointment(calendarContainer.value);"></i></button></h2>
+                         </div>
+                         <div class="row">
+                         <div class="pricing-bottom-left">
+                              <span class="pricing-dollar"><h5 id="recappie_views"></h5></span>
+                              <span class="pricing-dollar"><h5 id="recappie_favourites"></h5></span>
+                              <span class="pricing-dollar"
+                                    id="recappie_rating"></span>
+                              <span id="ingredients_view" class="pricing-dollar"><button class="section-btn pricing-btn"
+                                                                 onclick="document.getElementById('Rating').scrollIntoView();">Rate this
+                                   recappie</button></span>
+                         </div>
+                         </div>
+                    </div>
+               </div>
+          </div>
+          </div>
+     </section>
+
+
+     <!-- FEATURE -->
+     <section id="LetsCook" data-stellar-background-ratio="0.5" style="background: #f7f6ef;">
+          <div class="container">
+               <div class="row">
+
+                    <div class="col-md-4 col-sm-6">
+                         <div class="pricing-thumb-login">
+                              <div class="pricing-info" id="recappie_ingredients"></div>
+                         </div>
+                    </div>
+
+                    <div class="pricing-title">
+                         <div class="pricing-info">
+                              <div class="col-md-8 col-sm-8">
+                              <label class="switch">
+                              <input id = "instructions_display" type="checkbox">
+                              <span class="slider round"></span>
+                              </label>
+                              <div id="recappie_instructions"></div>
+                              </div>
+                              <div id="recappie_instructions_alt">
+                                   <div class="col-md-8 col-sm-8">
+                                        <div id="instructions-carousel" class="owl-carousel owl-theme"
+                                             style="display: none;">
+                                        </div>
+                                   </div>
+                              </div>
+                         </div>
+                    </div>
+                    </div>
+
+
+                    <section id="Influence">
+                    <div class="pricing-title">
+                         <div class="pricing-bottom-left">
+                              <div class="detail-box"><h4>Meal Influence</h4><hr/><em id="recappie_influence"></em></div>
+                         </div>
+                   </div>
+                   </section>
+                   <section id="Rating">
+                        <div class="pricing-title">
+                             <div class="pricing-bottom-left">
+                                 <div class="detail-box">
+                                      <span>
+                                        <img id="score_1" src="/images/recappie_icons/hat2.png" width="25"
+                                             height="25" onclick="setScore(1);"/>
+                                        <img id="score_2" src="/images/recappie_icons/hat2.png" width="25"
+                                             height="25" onclick="setScore(2);"/>
+                                        <img id="score_3" src="/images/recappie_icons/hat2.png" width="25"
+                                             height="25" onclick="setScore(3);"/>
+                                        <img id="score_4" src="/images/recappie_icons/hat2.png" width="25"
+                                             height="25" onclick="setScore(4);"/>
+                                        <img id="score_5" src="/images/recappie_icons/hat2.png" width="25"
+                                             height="25" onclick="setScore(5);"/>
+                                        <p id="recappie_rating_score" hidden>0</p>
+                                      </span>
+                                      <br><br><hr/>
+                                      <textarea class="form-control" rows="10" cols="60"
+                                                id="recappie_review"></textarea>
+                                      <br><br>
+                                      <button type="submit" class="section-btn pricing-btn"
+                                              onclick="submitReview()">Submit review</button>
+                                 </div>
+                             </div>
+                        </div>
+                        <div class="col-md-12 col-sm-12">
+                        <h2>Recent reviews</h2>
+                        <div id="reviews-carousel" class="owl-carousel-3 owl-theme-3">
+                        </div>
+                        <div><button
+                                 class="delete-btn pricing-btn" type="Submit"
+                                 onclick="window.open('https://recappie.atlassian.net/servicedesk/customer/portal/1');">Provide feedback</button>
+                        <br><br>
+                        <button
+                                 class="delete-btn pricing-btn" type="Submit"
+                                 onclick="window.open('https://recappie.atlassian.net/servicedesk/customer/portal/1/group/3/create/12');">Report recappie</button>
+                        </div>
+                        </div>
+                   </section>
+               </div>
+          </div>
+     </section>
+
+
+     <!-- ABOUT -->
+     <section id="Chef" data-stellar-background-ratio="0.5">
+          <div class="container">
+               <div class="row">
+
+                    <div class="col-md-offset-3 col-md-6 col-sm-12">
+                         <a id = "recappie_chef_link" href="#">
+                         <div id="recappie_chef_icon"></div>
+                         <div id="recappie_chef"></div>
+                         <div id="recappie_chef_story"></div>
+                         </a>
+                    </div>
+
+               </div>
+          </div>
+     </section>
+
+
+
+
+     <!-- FOOTER -->
+     <footer id="footer" data-stellar-background-ratio="0.5">
+          <div id="cookie-consent-banner" class="hidden">
+               <p id="cookie-message">T</p>
+               <button id="accept-cookies">OK</button>
+          </div>
+          <div class="container">
+               <div class="row">
+
+                    <div class="copyright-text col-md-12 col-sm-12">
+                         <div class="col-md-6 col-sm-6">
+                              <p>Copyright &copy; Recappie 2024</p>
+                         </div>
+                    </div>
+
+               </div>
+          </div>
+     </footer>
+
+
+     <!-- SCRIPTS -->
+     <script src="js/jquery.js"></script>
+     <script src="js/owl.carousel.min.js"></script>
+     <script src="js/bootstrap.min.js"></script>
+     <script src="js/jquery.stellar.min.js"></script>
+     <script src="js/smoothscroll.js"></script>
+     <script src="js/custom.js"></script>
+     <script src="functions.js"></script>
+     <script src="recappies.js"></script>
+     <script type="text/javascript" async defer src="//assets.pinterest.com/js/pinit.js"></script>
+
+
+
+</body>
+</html>

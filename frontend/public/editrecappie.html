@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+	 <title>Recappie</title>
+     <meta charset="UTF-8">
+     <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+     <meta name="description" content="">
+     <meta name="keywords" content="">
+     <meta name="team" content="">
+     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+     <link rel="stylesheet" href="css/bootstrap.min.css">
+     <link rel="stylesheet" href="css/owl.carousel.css">
+     <link rel="stylesheet" href="css/owl.theme.default.min.css">
+     <link rel="stylesheet" href="css/font-awesome.min.css">
+     <link rel="stylesheet" href="css/cookie-consent.css">
+
+     <!-- MAIN CSS -->
+     <link rel="stylesheet" href="css/tooplate-style.css">
+     <link rel="stylesheet" href="css/dark-theme.css">
+     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+
+</head>
+<body>
+
+     <!-- MENU -->
+     <section class="navbar custom-navbar navbar-fixed-top" role="navigation">
+          <div class="container">
+
+               <div class="navbar-header">
+                    <button class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                         <span class="icon icon-bar"></span>
+                         <span class="icon icon-bar"></span>
+                         <span class="icon icon-bar"></span>
+                    </button>
+
+                    <!-- lOGO TEXT HERE -->
+                    <a href="/cookbook" class="navbar-brand"><img src="images/icon.png" width="50" height="50"/>Recappie
+                    </a>
+               </div>
+
+               <!-- MENU LINKS -->
+               <div class="collapse navbar-collapse">
+                    <ul class="nav navbar-nav">
+                         <li><a href="/logout" class="smoothScroll">Log out</a></li>
+                    </ul>
+
+               </div>
+
+          </div>
+     </section>
+
+
+     <!-- FEATURE -->
+     <section id="home" data-stellar-background-ratio="0.5" style="background: #faf5df;">
+          <div class="overlay"></div>
+          <div class="container">
+               <div class="row">
+                    <div class="col-md-offset-3 col-md-6 col-sm-12">
+                         <button class="delete-btn pricing-btn" onclick="window.open('https://recappie.atlassian.net/servicedesk/customer/portal/1');">Beta Testing in progress - click here to leave
+                             feedback</button>
+                         <div class="home-info"><h1 id="recappie_title" contenteditable="true"></h1></div>
+                         <div ><img class="icon-img" id="recappie_icon" src="/images/recappie_icons/default.png"
+                                    alt="recappie icon" width="300"
+                                     height="300"/></div>
+                         <div>
+                                   <form id="icon_form" enctype = "multipart/form-data" action="/api/changerecappieicon"
+                                         method="post">
+                                        <div>
+                                             <label class="testimonial-item" for="new_icon"
+                                                    style="color: #ffffff;"><h4>Change Recappie icon</h4></label><input
+                                                     style="visibility:hidden" id="new_icon" type="file"
+                                                    name="new_icon">
+
+                                        </div>
+                                        <button class="link-btn pricing-btn" id='icon_upload_button' type="Submit"
+                                                  style="display:none;">Upload
+                                        </button>
+                                   </form>
+                              </div>
+
+                         <div>
+
+                   </div></div>
+
+               </div>
+          </div>
+     </section>
+
+
+     <!-- FEATURE -->
+     <section id="Details" data-stellar-background-ratio="0.5">
+          <div id="unitContainer" hidden></div>
+          <div class="container">
+               <div class="row">
+
+                    <div class="col-md-12 col-sm-12">
+                         <div class="row">
+                              <button class="delete-btn pricing-btn">Please ensure that you do not upload any content
+                                   which is subject to copyright that is not owned by you.</button>
+                         </div>
+                         <div class="pricing-thumb-login">
+                             <div class="pricing-bottom"></div>
+
+                              <div class="row">
+                                   <div><h3>Summary Description</h3></div><br>
+                                   <div><em id="recappie_description" contenteditable="true"></em> </div><div class="text-success"
+                                                                                   id="description_update"></div>
+                              </div>
+                              <hr/>
+                              <div class="row">
+                              <datalist id="units"></datalist>
+                              <datalist id="ingredients"></datalist>
+                              <datalist id="cuisine_list"></datalist>
+                              <table>
+                                   <tbody id = "recappie_ingredients">
+                                   <tr>
+                                        <th style="width: 20%"><h4>Amount</h4></th>
+                                        <th style="width: 20%"><h4>Unit</h4></th>
+                                        <th><h4>Ingredient</h4></th>
+                                   </tr>
+                                   </tbody>
+                              </table>
+                              <hr/>
+                              </div>
+                              <div class="pricing-bottom">
+                              <div class="row">
+                                   <span class="pricing-dollar">Serves<input class="form-control" id="recappie_serves"
+                                                                             type="number"
+                                                                       contenteditable="true" value="0" style="text-align:center;"> </span>
+
+                              <div>
+                                   <span class="pricing-dollar">
+                                        Difficulty:
+                                        <br><select name="difficulty" id = "recappie_difficulty">
+                                             <option value="1">Easy</option>
+                                             <option value="2">Medium</option>
+                                             <option value="3">Hard</option>
+                                        </select>
+                                   </span>
+                              </div>
+                              </div>
+                              </div>
+                              <hr/>
+                              <div class="row">
+                              <div class="pricing-bottom">
+                                   <span class="pricing-dollar"><input class="form-control" id="recappie_preptime"
+                                                                       type="number"
+                                                                       contenteditable="true" value="0"
+                                                                             style="text-align:right;"> minutes
+                                        preparation
+                                   </span>
+                                   <span class="pricing-dollar"><input class="form-control" id="recappie_time"
+                                                                       type="number"
+                                                                       contenteditable="true" value="0"
+                                                                                style="text-align:right;">
+                                        minutes to cook
+                                   </span>
+                              </div>
+                              </div>
+                              <hr/>
+                              <div class="row">
+                              <div class="pricing-bottom">
+                                   <span class="pricing-dollar" >
+                                        <input id="recappie_cuisine" list="cuisine_list" type="text" value="Enter
+                                        cuisine"></span>
+                             </div>
+                              <div class="pricing-bottom">
+                                   <div class="pricing-dollar">
+                                        <label for="breakfast"><h4>Breakfast</h4></label>
+                                        <input type="checkbox" id="breakfast" name="Breakfast" value="1"><br>
+                                        <label for="brunch"><h4>Brunch</h4></label>
+                                        <input type="checkbox" id="brunch" name="Brunch" value="2"><br>
+                                        <label for="lunch"><h4>Lunch</h4></label>
+                                        <input type="checkbox" id="lunch" name="Lunch" value="3"><br>
+                                        <label for="dinner"><h4>Dinner</h4></label>
+                                        <input type="checkbox" id="dinner" name="Dinner" value="4"><br>
+                                        <label for="snack"><h4>Snack</h4></label>
+                                        <input type="checkbox" id="snack" name="Snack" value="5"><br>
+                                   </div>
+                              </div>
+                         </div>
+                    </div>
+
+                    <div class="col-md-12">
+                        <div class="pricing-title">
+                             <div class="pricing-info"><br>
+                                  <div id="recappie_instructions">
+
+                                  </div>
+
+                             </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-12">
+                         <div class="pricing-title">
+                              <div class="pricing-info">
+                                   <h2>Describe the story behind this recappie</h2>
+                                   <br><br>
+                                   <div class="detail-box"><h4 id="recappie_influence"><em>Describe the influence behind the recappie</em></h4><div class="text-success"
+                                                                                       id="influence_update"></div></div>
+                              <button class="link-btn pricing-btn" type="Submit"
+                                      onclick="i=document.getElementById('recappie_influence');i.setAttribute('contenteditable', 'true');">Edit</button>
+                              </div>
+                         </div>
+                    </div>
+                    <section id="Media">
+                     <div>
+                                   <form id = "media_form" enctype = "multipart/form-data"
+                                         action="/api/uploadrecappiemedia"
+                                         method="post">
+                                        <div>
+                                             <label class="testimonial-item" for="new_media"><h3
+                                                     id="media_upload">Select media to upload</h3>
+                                                  <input  id="new_media" type="file"
+                                                         name="new_media" multiple>
+                                             </label>
+                                        </div>
+                                        <button class="link-btn pricing-btn" id='media_upload_button' type="Submit"
+                                                style="display:none;" >Upload
+                                        </button>
+                                   </form>
+                     </div>
+                     </section>
+                     <div id="recappie_media">
+
+                    </div>
+                    <div class="row">
+                         <button class="section-btn pricing-btn">Please ensure that you do not upload any content which is subject to copyright that is not owned by you.</button>
+                    </div>
+                         <br><br><br>
+                    <div class="row">
+                         <button class="section-btn pricing-btn" onClick="deleteRecappie()">DELETE RECAPPIE</button>
+                    </div>
+               </div>
+          </div>
+     </section>
+
+
+     <!-- ABOUT -->
+     <section id="Chef" data-stellar-background-ratio="0.5">
+          <div class="container">
+               <div class="row">
+
+                    <div class="col-md-offset-3 col-md-6 col-sm-12">
+                         <div id="recappie_chef_icon"></div>
+                         <div id="recappie_chef"></div>
+                         <div id="recappie_chef_story"></div>
+                    </div>
+
+               </div>
+          </div>
+     </section>
+
+     <!-- FOOTER -->
+     <footer id="footer" data-stellar-background-ratio="0.5">
+          <div id="cookie-consent-banner" class="hidden">
+               <p id = "cookie-message"></p>
+               <button id="accept-cookies">OK</button>
+          </div>
+          <div class="container">
+               <div class="row">
+
+                    <div class="copyright-text col-md-12 col-sm-12">
+                         <div class="col-md-6 col-sm-6">
+                              <p>Copyright &copy; Recappie 2024</p>
+                         </div>
+                    </div>
+
+               </div>
+          </div>
+     </footer>
+
+
+     <!-- SCRIPTS -->
+     <script src="functions.js"></script>
+     <script src="editrecappie.js"></script>
+     <script src="js/jquery.js"></script>
+     <script src="js/bootstrap.min.js"></script>
+     <script src="js/jquery.stellar.min.js"></script>
+     <!--<script src="js/owl.carousel.min.js"></script>-->
+     <script src="js/smoothscroll.js"></script>
+     <script src="js/custom.js"></script>
+
+</body>
+</html>

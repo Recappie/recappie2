@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+	 <title>Recappie</title>
+     <meta charset="UTF-8">
+     <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+     <meta name="description" content="">
+     <meta name="keywords" content="">
+     <meta name="team" content="">
+     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+     <link rel="stylesheet" href="css/bootstrap.min.css">
+     <link rel="stylesheet" href="css/owl.carousel.css">
+     <link rel="stylesheet" href="css/owl.theme.default.min.css">
+     <link rel="stylesheet" href="css/font-awesome.min.css">
+     <link rel="stylesheet" href="css/cookie-consent.css">
+
+     <!-- MAIN CSS -->
+     <link rel="stylesheet" href="css/tooplate-style.css">
+     <link rel="stylesheet" href="css/dark-theme.css">
+     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+
+</head>
+<body>
+
+     <!-- PRE LOADER
+     <section class="preloader">
+          <div class="spinner">
+               <span class="spinner-rotate"></span>
+
+          </div>
+     </section> -->
+
+
+     <!-- MENU -->
+     <section class="navbar custom-navbar navbar-fixed-top" role="navigation">
+          <div class="container">
+
+               <div class="navbar-header">
+                    <button class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                         <span class="icon icon-bar"></span>
+                         <span class="icon icon-bar"></span>
+                         <span class="icon icon-bar"></span>
+                    </button>
+
+                    <!-- lOGO TEXT HERE -->
+                    <a href="/index" class="navbar-brand"><img src="images/icon.png" width="50" height="50"/>Recappie
+                    </a>
+               </div>
+          </div>
+     </section>
+
+
+     <!-- FEATURE -->
+     <section id="home" data-stellar-background-ratio="0.5" style="background: #faf5df;">
+          <div class="overlay"></div>
+          <div class="container">
+               <div class="row">
+                    <div class="col-md-offset-3 col-md-6 col-sm-12">
+                         <button class="delete-btn pricing-btn" onclick="window.open('https://recappie.atlassian.net/servicedesk/customer/portal/1');">Beta Testing in progress - click here to leave feedback</button>
+                         <h1>Sign up to Recappie</h1>
+                         <div class="pricing-thumb">
+                              <form action="/signup" method="post">
+                                   <br><input type="text" class="form-control" placeholder="username" id="username"
+                                          name="username"
+                                          required><br><div class="text-danger" id="username_check"></div><br>
+                                   <input type="text" class="form-control" placeholder="email" id="email" name="email"
+                                   required><br>
+                                   <p>Minimum 8 characters</p>
+                                   <input type="password" class="form-control" placeholder="password" id="password"
+                                          name="password" required><br>
+                                   <input type="password" class="form-control" placeholder="confirm password"
+                                          id="confirm_password"
+                                          name="confirm_password" required><br>
+                                   <div class="text-danger" id="formError"></div>
+                                   <p><input type="checkbox" class="form-check-input"
+                                                             id="userAgreement" required>
+                                   I agree to the </p><a href="/terms" target="_blank"><p>Terms and
+                                   Conditions</p></a>
+                                   <div class="pricing-button">
+                                   <button type="submit" class="section-btn pricing-btn">Sign up</button>
+                                   </div>
+                                   <div><a href="/login">Log in</a></div>
+                              </form>
+                              <div><a href="/login"><p>Already signed
+                              up? - Login</p><a><br></div>
+                         </div>
+                    </div>
+               </div>
+          </div>
+     </section>
+     <section>
+     <div class="row">
+
+                    <div class="col-md-12 col-sm-12">
+                         <div class="section-title">
+                              <div class="detail-box-2">
+                              <h2 style="position:center;text-align:center;">Hello Chefs!</h2><br>
+                              <p>Thank you for joining us on the very start of our Recappie journey. We hope you
+                                   enjoy Recappie and how it makes sharing our favourite recipes even easier!</p>
+                              <p>Please take time to make an account, upload your own Recappies, follow other chefs, try out their food, rate and comment.</p>
+                              <p>We are excited to create an easy to use home cooking sharing platform that aims to
+                                   revolutionise how we share food with our friends and family. We are glad you are
+                                   part of the journey from the very beginning!</p>
+                              <p>We are proud that we:<br><br>- Are completely free to use<br>- Don't have any
+                                   ads<br>- Don't use cookies to track your activity across sites</p>
+                              </div>
+               </div>
+          </div>
+     </div>
+     </section>
+
+
+     <!-- FOOTER -->
+     <footer id="footer" data-stellar-background-ratio="0.5">
+          <div id="cookie-consent-banner" class="hidden">
+               <p id="cookie-message"></p>
+               <button id="accept-cookies">OK</button>
+          </div>
+          <div class="container">
+               <div class="row">
+
+                    <div class="copyright-text col-md-12 col-sm-12">
+                         <div class="col-md-6 col-sm-6">
+                              <p>Copyright &copy; Recappie 2024</p>
+                         </div>
+                    </div>
+
+               </div>
+          </div>
+     </footer>
+
+
+     <!-- SCRIPTS -->
+     <script src="functions.js"></script>
+     <script src="signup.js"></script>
+     <script src="js/jquery.js"></script>
+     <script src="js/bootstrap.min.js"></script>
+     <script src="js/jquery.stellar.min.js"></script>
+     <script src="js/owl.carousel.min.js"></script>
+     <script src="js/smoothscroll.js"></script>
+     <script src="js/custom.js"></script>
+
+</body>
+</html>

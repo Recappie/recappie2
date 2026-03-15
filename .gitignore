@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+*.egg-info/
+
+# Logs
+*.log
+
+# Database files (live data — commit recappie-init.db only if desired)
+recappie.db
+recappie-real.db
+recappie-test.db
+
+# Secrets
+auth/config.ini
+
+# User-uploaded media
+frontend/public/images/
+frontend/images/
+
+# Node
+frontend/node_modules/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
